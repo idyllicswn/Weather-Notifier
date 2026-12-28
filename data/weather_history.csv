@@ -514,3 +514,4 @@ Timestamp,Location,Temperature_C,Humidity_%,Condition
 2026-12-27T18:27:23.512640,"Sundar Bajar,Nepal",13.4,174,UNHEALTHY
 2026-12-28T08:05:59.930078,"Sundar Bajar,Nepal",21.4,171,UNHEALTHY
 2026-12-28T16:42:29.421849,"Sundar Bajar,Nepal",13.5,167,UNHEALTHY
+2026-12-28T19:59:00.147969,"Sundar Bajar,Nepal",12.8,166,UNHEALTHY
